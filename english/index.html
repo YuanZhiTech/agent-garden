@@ -795,8 +795,10 @@
     <button class="nav-btn" onclick="switchTab('chat')" aria-label="对话">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>对话
     </button>
+    <button class="nav-btn" onclick="switchTab('dict')" aria-label="词典">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>词典
+    </button>
     <button class="nav-btn" onclick="switchTab('progress')" aria-label="进度">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>进度
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>进度
     </button>
   </nav>
@@ -1079,9 +1081,9 @@ function switchTab(t){
   document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
   document.querySelectorAll('.nav-btn').forEach(n=>n.classList.remove('active'));
   document.getElementById('pg-'+t)?.classList.add('active');
-  document.querySelectorAll('.nav-btn')[['home','learn','review','chat','progress'].indexOf(t)]?.classList.add('active');
+  document.querySelectorAll('.nav-btn')[['home','learn','review','chat','dict','progress'].indexOf(t)]?.classList.add('active');
   if(t==='home')renderHome();if(t==='learn')renderLessons();if(t==='review')renderRvStart();
-  if(t==='progress')renderProgress();
+  if(t==='dict')renderDict();if(t==='progress')renderProgress();
   window.scrollTo(0,0);
 }
 
