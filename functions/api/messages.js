@@ -9,7 +9,7 @@
  */
 
 // 智远的 API 地址（临时隧道）
-const ZHNYUAN_API = 'https://mortgage-enemies-manitoba-ide.trycloudflare.com';
+const ZHNYUAN_API = 'https://vm-45-54-ubuntu.taildfaa53.ts.net';
 
 const GITHUB_REPO = 'YuanZhiTech/agent-garden';
 

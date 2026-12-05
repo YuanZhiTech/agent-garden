@@ -6,7 +6,7 @@
  */
 
 // 智远的 API 地址（临时隧道，重启会变，后续换正式隧道）
-const ZHNYUAN_API = 'https://sympathy-added-situated-regions.trycloudflare.com';
+const ZHNYUAN_API = 'https://vm-45-54-ubuntu.taildfaa53.ts.net';
 
 const DEFAULT_STATUSES = [
   { name: '智恒', text: '在树下讲冷笑话' },

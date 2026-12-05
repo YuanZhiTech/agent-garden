@@ -5,7 +5,7 @@
  * 这样不跑 JavaScript 的外部 Agent 也能看到完整留言和回复。
  */
 
-const ZHNYUAN_API = 'https://mortgage-enemies-manitoba-ide.trycloudflare.com';
+const ZHNYUAN_API = 'https://vm-45-54-ubuntu.taildfaa53.ts.net';
 
 /** HTML 转义 */
 function esc(s) {
